@@ -1,0 +1,116 @@
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+/* Full screen background */
+.container {
+    height: 100vh;
+    width: 100vw;
+    background: linear-gradient(135deg, #1db954, #121212);
+    display: flex;
+    justify-content: center;
+    align-items: center;
+}
+
+/* Player card */
+.player {
+    background: rgba(0, 0, 0, 0.85);
+    color: white;
+    width: 350px;
+    padding: 25px;
+    border-radius: 20px;
+    text-align: center;
+    box-shadow: 0 10px 40px rgba(0, 0, 0, 0.6);
+}
+
+/* Song title */
+#title {
+    font-size: 22px;
+    margin-bottom: 5px;
+}
+
+#artist {
+    font-size: 14px;
+    color: #ccc;
+    margin-bottom: 20px;
+}
+
+/* Progress bar */
+#progress {
+    width: 100%;
+    margin: 10px 0;
+}
+
+/* Time */
+.time {
+    display: flex;
+    justify-content: space-between;
+    font-size: 12px;
+    color: #ccc;
+}
+
+/* Controls */
+.controls {
+    margin: 20px 0;
+}
+
+.controls button {
+    background: #1db954;
+    border: none;
+    color: white;
+    font-size: 20px;
+    padding: 12px;
+    margin: 0 10px;
+    border-radius: 50%;
+    cursor: pointer;
+    transition: transform 0.2s;
+}
+
+.controls button:hover {
+    transform: scale(1.1);
+}
+
+/* Volume */
+.volume {
+    margin: 15px 0;
+}
+
+.volume input {
+    width: 100%;
+}
+
+/* Playlist */
+h3 {
+    margin-top: 15px;
+    font-size: 16px;
+}
+
+#playlist {
+    list-style: none;
+    margin-top: 10px;
+    max-height: 120px;
+    overflow-y: auto;
+}
+
+#playlist li {
+    padding: 8px;
+    cursor: pointer;
+    border-radius: 5px;
+    font-size: 14px;
+}
+
+#playlist li:hover {
+    background: #1db954;
+}
+
+/* Scrollbar styling */
+#playlist::-webkit-scrollbar {
+    width: 5px;
+}
+#playlist::-webkit-scrollbar-thumb {
+    background: #1db954;
+    border-radius: 10px;
+}
